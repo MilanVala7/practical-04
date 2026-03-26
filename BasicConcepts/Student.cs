@@ -2,7 +2,7 @@
 
 internal class Student
 {
-    public string Name;
+    public string? Name;
     public decimal[] Marks = new decimal[5];
     public static decimal AverageMarks;
 
